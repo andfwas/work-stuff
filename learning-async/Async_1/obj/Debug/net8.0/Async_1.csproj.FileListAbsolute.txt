@@ -1,0 +1,14 @@
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\bin\Debug\net8.0\Async_1.exe
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\bin\Debug\net8.0\Async_1.deps.json
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\bin\Debug\net8.0\Async_1.runtimeconfig.json
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\bin\Debug\net8.0\Async_1.dll
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\bin\Debug\net8.0\Async_1.pdb
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\obj\Debug\net8.0\Async_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\obj\Debug\net8.0\Async_1.AssemblyInfoInputs.cache
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\obj\Debug\net8.0\Async_1.AssemblyInfo.cs
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\obj\Debug\net8.0\Async_1.csproj.CoreCompileInputs.cache
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\obj\Debug\net8.0\Async_1.dll
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\obj\Debug\net8.0\refint\Async_1.dll
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\obj\Debug\net8.0\Async_1.pdb
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\obj\Debug\net8.0\Async_1.genruntimeconfig.cache
+C:\Users\smartan\source\code\code\work-stuff\learning-async\Async_1\obj\Debug\net8.0\ref\Async_1.dll
